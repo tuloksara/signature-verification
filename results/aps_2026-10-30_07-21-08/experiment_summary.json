@@ -1,0 +1,22 @@
+{
+    "hyperparameters": {
+        "name": "swap_aps_other_feat",
+        "epochs": 40,
+        "pairs_per_epoch": 20000,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.05,
+        "margin": 0.3,
+        "input_dimension": 21,
+        "features": [
+            "x",
+            "y",
+            "pressure"
+        ],
+        "max_length": 1000
+    },
+    "results": {
+        "EER": 0.07216183574841151,
+        "AUC": 0.9799784250341678,
+        "Threshold": 0.7398324195599508
+    }
+}

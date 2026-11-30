@@ -1,0 +1,34 @@
+{
+    "hyperparameters": {
+        "name": "log_covariance",
+        "epochs": 40,
+        "pairs_per_epoch": 20000,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.05,
+        "margin": 0.3,
+        "input_dimension": 136,
+        "features": [
+            "x",
+            "y",
+            "pressure",
+            "dt",
+            "vp",
+            "vx",
+            "vy",
+            "theta_v",
+            "v",
+            "ax",
+            "ay",
+            "a",
+            "at",
+            "ac",
+            "j",
+            "distance"
+        ]
+    },
+    "results": {
+        "EER": 0.07097249508909048,
+        "AUC": 0.9813743431932935,
+        "Threshold": 0.7712303996096247
+    }
+}

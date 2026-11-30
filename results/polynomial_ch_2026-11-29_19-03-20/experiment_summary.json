@@ -1,0 +1,35 @@
+{
+    "hyperparameters": {
+        "name": "polynomial",
+        "epochs": 40,
+        "pairs_per_epoch": 20000,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.05,
+        "margin": 0.3,
+        "input_dimension": 64,
+        "features": [
+            "x",
+            "y",
+            "pressure",
+            "dt",
+            "vp",
+            "vx",
+            "vy",
+            "theta_v",
+            "v",
+            "ax",
+            "ay",
+            "a",
+            "at",
+            "ac",
+            "j",
+            "distance"
+        ],
+        "method": "chebyshev"
+    },
+    "results": {
+        "EER": 0.06219806763285028,
+        "AUC": 0.9838595943310271,
+        "Threshold": 0.7924970275944491
+    }
+}

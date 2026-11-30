@@ -1,0 +1,35 @@
+{
+    "hyperparameters": {
+        "name": "znorm_before_local_resampled",
+        "epochs": 40,
+        "pairs_per_epoch": 20000,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.05,
+        "margin": 0.3,
+        "input_dimension": 16,
+        "features": [
+            "x",
+            "y",
+            "pressure",
+            "dt",
+            "vp",
+            "vx",
+            "vy",
+            "theta_v",
+            "v",
+            "ax",
+            "ay",
+            "a",
+            "at",
+            "ac",
+            "j",
+            "distance"
+        ],
+        "target_length": 800
+    },
+    "results": {
+        "EER": 0.08589975845410631,
+        "AUC": 0.9725324221382269,
+        "Threshold": 0.8006609157807585
+    }
+}

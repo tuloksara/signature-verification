@@ -1,0 +1,34 @@
+{
+    "hyperparameters": {
+        "name": "padding",
+        "epochs": 40,
+        "pairs_per_epoch": 20000,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.05,
+        "margin": 0.3,
+        "input_dimension": 16,
+        "features": [
+            "x",
+            "y",
+            "pressure",
+            "dt",
+            "vp",
+            "vx",
+            "vy",
+            "theta_v",
+            "v",
+            "ax",
+            "ay",
+            "a",
+            "at",
+            "ac",
+            "j",
+            "distance"
+        ]
+    },
+    "results": {
+        "EER": 0.05832514734729466,
+        "AUC": 0.9858544463545077,
+        "Threshold": 0.8736621737478575
+    }
+}

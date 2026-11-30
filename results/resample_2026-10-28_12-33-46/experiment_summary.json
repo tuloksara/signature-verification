@@ -1,0 +1,35 @@
+{
+    "hyperparameters": {
+        "name": "avg_local_resampled",
+        "epochs": 40,
+        "pairs_per_epoch": 20000,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.05,
+        "margin": 0.3,
+        "input_dimension": 16,
+        "features": [
+            "x",
+            "y",
+            "pressure",
+            "dt",
+            "vp",
+            "vx",
+            "vy",
+            "theta_v",
+            "v",
+            "ax",
+            "ay",
+            "a",
+            "at",
+            "ac",
+            "j",
+            "distance"
+        ],
+        "target_length": 1000
+    },
+    "results": {
+        "EER": 0.09614440078546084,
+        "AUC": 0.9662191197781717,
+        "Threshold": 0.8380235433576537
+    }
+}

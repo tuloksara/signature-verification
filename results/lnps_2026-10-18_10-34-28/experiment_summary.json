@@ -1,0 +1,25 @@
+{
+    "hyperparameters": {
+        "name": "lnps",
+        "epochs": 40,
+        "pairs_per_epoch": 20000,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.05,
+        "margin": 0.3,
+        "input_dimension": 18,
+        "features": [
+            "length normalized path signature (x, y, p)",
+            "vx",
+            "vy",
+            "ax",
+            "ay",
+            "vp"
+        ],
+        "max_length": 1000
+    },
+    "results": {
+        "EER": 0.051694499016967266,
+        "AUC": 0.9889536464116911,
+        "Threshold": 0.8178605437265762
+    }
+}
